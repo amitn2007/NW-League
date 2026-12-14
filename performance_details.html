@@ -1,385 +1,79 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Northwest Autumn Mixed Doubles 2026 – Performance Details</title>
+<title>Northwest Autumn Mixed Doubles 2026 – Performance details</title>
 <style>
-  :root {
-    color-scheme: light dark;
-    --bg: #f4f6f5;
-    --surface: #ffffff;
-    --text: #1d2421;
-    --muted: #5b6661;
-    --border: #d5dcd8;
-    --head-bg: #1f4d3a;
-    --head-text: #ffffff;
-    --alt-row: #f1f5f3;
-    --link: #1a6b4f;
-    --win: #14532d;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #101614;
-      --surface: #1a221f;
-      --text: #e5ece8;
-      --muted: #9daaa3;
-      --border: #2e3a35;
-      --head-bg: #2b5f49;
-      --head-text: #f1f7f3;
-      --alt-row: #172019;
-      --link: #7fd1ad;
-      --win: #9ee6c0;
-    }
-  }
-  * { box-sizing: border-box; }
-  html, body { margin: 0; padding: 0; }
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-    font-size: 15px;
-    line-height: 1.4;
-  }
-  .container { max-width: 1200px; margin: 0 auto; padding: 16px 12px; }
-  header h1 { margin: 0 0 4px; font-size: clamp(1.2rem, 2.4vw, 1.5rem); }
-  .legend { margin: 0 0 8px; color: var(--muted); font-size: 0.88rem; }
-  .legend strong { color: var(--text); }
-  .back { margin: 0 0 4px; font-size: 0.9rem; }
-  a { color: var(--link); font-weight: 600; }
-  h2 { font-size: 1.05rem; margin: 18px 0 4px; }
-  .caption { margin: 0 0 6px; color: var(--muted); font-size: 0.82rem; }
-  .table-wrap {
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    background: var(--surface);
-    overflow-x: auto;
-  }
-  table { width: 100%; border-collapse: collapse; font-size: 0.9rem; table-layout: fixed; }
-  th, td {
-    padding: 6px 8px;
-    text-align: left;
-    vertical-align: top;
-    border-bottom: 1px solid var(--border);
-    overflow-wrap: anywhere;
-  }
-  thead th {
-    background: var(--head-bg);
-    color: var(--head-text);
-    font-weight: 600;
-    white-space: nowrap;
-  }
-  tbody tr:nth-child(even) td { background: var(--alt-row); }
-  tbody tr:last-child td { border-bottom: none; }
-  .num { text-align: right; white-space: nowrap; }
-  .pct { text-align: right; font-weight: 700; color: var(--win); white-space: nowrap; }
-  .grid { display: grid; grid-template-columns: 1fr; gap: 0 16px; align-items: start; }
-  @media (min-width: 900px) { .grid { grid-template-columns: 1fr 1fr; } }
-  @media (max-width: 720px) {
-    .container { padding: 12px 8px; }
-    th, td { padding: 5px 5px; font-size: 0.8rem; }
-  }
+:root{color-scheme:light dark;--bg:#f4f6f5;--surface:#ffffff;--text:#1d2421;--muted:#5b6661;--border:#d5dcd8;--head-bg:#1f4d3a;--head-text:#ffffff;--alt:#f1f5f3;--link:#1a6b4f;--win:#14532d}
+@media (prefers-color-scheme: dark){:root{--bg:#101614;--surface:#1a221f;--text:#e5ece8;--muted:#9daaa3;--border:#2e3a35;--head-bg:#2b5f49;--head-text:#f1f7f3;--alt:#172019;--link:#7fd1ad;--win:#9ee6c0}}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:15px;line-height:1.4}
+.container{max-width:1200px;margin:0 auto;padding:16px 12px}
+h1{font-size:clamp(1.2rem,2.4vw,1.5rem);margin:0 0 4px}
+h2{font-size:1.05rem;margin:18px 0 4px}
+.legend{font-size:0.88rem;color:var(--muted);margin:0 0 8px}
+.topbar{margin:0 0 10px}
+.back{display:inline-block;padding:7px 14px;border:1px solid var(--link);border-radius:8px;background:var(--surface);color:var(--link);font-weight:600;text-decoration:none}
+a{color:var(--link)}
+.grid{display:grid;grid-template-columns:1fr;gap:0 16px}
+@media (min-width:900px){.grid{grid-template-columns:1fr 1fr}}
+.block{min-width:0}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;overflow:hidden;margin-bottom:8px}
+table{width:100%;border-collapse:collapse;font-size:0.9rem}
+th,td{padding:7px 10px;text-align:left;vertical-align:top}
+thead th{background:var(--head-bg);color:var(--head-text);font-weight:600;white-space:nowrap}
+tbody td{border-bottom:1px solid var(--border)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:nth-child(even){background:var(--alt)}
+.num{text-align:right}
+.highlights ul{margin:6px 0 0;padding-left:20px}
+.highlights li{margin:0 0 6px}
+.notes{font-size:0.82rem;color:var(--muted);margin:14px 0 0}
+@media (max-width:720px){
+  .card{background:none;border:none;border-radius:0;overflow:visible}
+  table.stack thead{display:none}
+  table.stack, table.stack tbody, table.stack tr, table.stack td{display:block;width:100%}
+  table.stack tbody tr{background:var(--surface);border:1px solid var(--border);border-radius:10px;margin-bottom:10px;overflow:hidden}
+  table.stack tbody tr:nth-child(even){background:var(--surface)}
+  table.stack td{border:none;padding:6px 12px}
+  table.stack td + td{border-top:1px solid var(--border)}
+  table.stack td.num{text-align:left}
+  table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:0.7rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600}
+}
+
 </style>
 </head>
 <body>
 <div class="container">
+<p class="topbar"><a class="back" href="index.html">← Back to team results</a></p>
+<h1>Performance details</h1>
+<p class="legend">Doubles matches only, Match Days 1 to 10. Forfeits are excluded. Win % = wins ÷ matches × 100.</p>
+<div class="grid">
+<section class="block"><h2>Men – B Teams</h2><div class="card"><table class="stack"><thead><tr><th>Player</th><th>Club</th><th class="num">Matches</th><th class="num">Wins</th><th class="num">Losses</th><th class="num">Win %</th></tr></thead><tbody><tr><td data-label="Player">Rob Connolly</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">2</td><td class="num" data-label="Losses">0</td><td class="num" data-label="Win %">100.0</td></tr><tr><td data-label="Player">Bobby Sweeney</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">5</td><td class="num" data-label="Losses">1</td><td class="num" data-label="Win %">83.3</td></tr><tr><td data-label="Player">Samuel Perren</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">5</td><td class="num" data-label="Losses">1</td><td class="num" data-label="Win %">83.3</td></tr><tr><td data-label="Player">David Grainger</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">10</td><td class="num" data-label="Wins">8</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">80.0</td></tr><tr><td data-label="Player">Phil Dilleyston</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">10</td><td class="num" data-label="Wins">8</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">80.0</td></tr><tr><td data-label="Player">Jordan Wallace</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Losses">1</td><td class="num" data-label="Win %">75.0</td></tr><tr><td data-label="Player">Mark Wylam</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">12</td><td class="num" data-label="Wins">8</td><td class="num" data-label="Losses">4</td><td class="num" data-label="Win %">66.7</td></tr><tr><td data-label="Player">Maxim Dobrynin</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">4</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">66.7</td></tr><tr><td data-label="Player">Shaun Hamilton</td><td data-label="Club">Strabane</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">4</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">66.7</td></tr><tr><td data-label="Player">David Craig</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">14</td><td class="num" data-label="Wins">9</td><td class="num" data-label="Losses">5</td><td class="num" data-label="Win %">64.3</td></tr><tr><td data-label="Player">Indrajith Prasanna</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">8</td><td class="num" data-label="Wins">5</td><td class="num" data-label="Losses">3</td><td class="num" data-label="Win %">62.5</td></tr><tr><td data-label="Player">Jim Mccann</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">8</td><td class="num" data-label="Wins">5</td><td class="num" data-label="Losses">3</td><td class="num" data-label="Win %">62.5</td></tr><tr><td data-label="Player">Barry Porter</td><td data-label="Club">Strabane</td><td class="num" data-label="Matches">10</td><td class="num" data-label="Wins">6</td><td class="num" data-label="Losses">4</td><td class="num" data-label="Win %">60.0</td></tr><tr><td data-label="Player">Cian Hackett</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">12</td><td class="num" data-label="Wins">7</td><td class="num" data-label="Losses">5</td><td class="num" data-label="Win %">58.3</td></tr><tr><td data-label="Player">Cian Blake</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">8</td><td class="num" data-label="Wins">4</td><td class="num" data-label="Losses">4</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Liam Mccurry</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Losses">3</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Conor Fitzerald</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">1</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Aidan Mccurry</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">10</td><td class="num" data-label="Wins">4</td><td class="num" data-label="Losses">6</td><td class="num" data-label="Win %">40.0</td></tr><tr><td data-label="Player">Gary Curry</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">8</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Losses">5</td><td class="num" data-label="Win %">37.5</td></tr><tr><td data-label="Player">Kieran Mccauley</td><td data-label="Club">Strabane</td><td class="num" data-label="Matches">8</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Losses">5</td><td class="num" data-label="Win %">37.5</td></tr><tr><td data-label="Player">Amit Neogi</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">2</td><td class="num" data-label="Losses">4</td><td class="num" data-label="Win %">33.3</td></tr><tr><td data-label="Player">Charles Duddy</td><td data-label="Club">Strabane</td><td class="num" data-label="Matches">10</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Losses">7</td><td class="num" data-label="Win %">30.0</td></tr><tr><td data-label="Player">Conor Loughrey</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">8</td><td class="num" data-label="Wins">2</td><td class="num" data-label="Losses">6</td><td class="num" data-label="Win %">25.0</td></tr><tr><td data-label="Player">Conor Mccloskey</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">3</td><td class="num" data-label="Win %">25.0</td></tr><tr><td data-label="Player">Donal Chambers</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">3</td><td class="num" data-label="Win %">25.0</td></tr><tr><td data-label="Player">David Lewis</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">5</td><td class="num" data-label="Win %">16.7</td></tr><tr><td data-label="Player">Keith Bloomfield</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">8</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">7</td><td class="num" data-label="Win %">12.5</td></tr><tr><td data-label="Player">Rodger O Connor</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">4</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Jack Westman</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Nigel Patterson</td><td data-label="Club">Strabane</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Nyasha Chipamba</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Shane Coyle</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Vincent O&#x27;Toole</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">0.0</td></tr></tbody></table></div></section>
+<section class="block"><h2>Men – C Teams</h2><div class="card"><table class="stack"><thead><tr><th>Player</th><th>Club</th><th class="num">Matches</th><th class="num">Wins</th><th class="num">Losses</th><th class="num">Win %</th></tr></thead><tbody><tr><td data-label="Player">Giles Hay</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">12</td><td class="num" data-label="Wins">12</td><td class="num" data-label="Losses">0</td><td class="num" data-label="Win %">100.0</td></tr><tr><td data-label="Player">Charles Duddy</td><td data-label="Club">Strabane</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">4</td><td class="num" data-label="Losses">0</td><td class="num" data-label="Win %">100.0</td></tr><tr><td data-label="Player">Jimmy Miller</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">2</td><td class="num" data-label="Losses">0</td><td class="num" data-label="Win %">100.0</td></tr><tr><td data-label="Player">Adam Mcglue</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">8</td><td class="num" data-label="Wins">7</td><td class="num" data-label="Losses">1</td><td class="num" data-label="Win %">87.5</td></tr><tr><td data-label="Player">John O&#x27;Dwyer</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">10</td><td class="num" data-label="Wins">8</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">80.0</td></tr><tr><td data-label="Player">Greg Mcnutt</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">14</td><td class="num" data-label="Wins">11</td><td class="num" data-label="Losses">3</td><td class="num" data-label="Win %">78.6</td></tr><tr><td data-label="Player">Anthony Boland</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Losses">1</td><td class="num" data-label="Win %">75.0</td></tr><tr><td data-label="Player">Mark Shevlin</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">4</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">66.7</td></tr><tr><td data-label="Player">Martin Timony</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">4</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">66.7</td></tr><tr><td data-label="Player">Gavin Gallagher</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">8</td><td class="num" data-label="Wins">5</td><td class="num" data-label="Losses">3</td><td class="num" data-label="Win %">62.5</td></tr><tr><td data-label="Player">Nigel Patterson</td><td data-label="Club">Strabane</td><td class="num" data-label="Matches">18</td><td class="num" data-label="Wins">11</td><td class="num" data-label="Losses">7</td><td class="num" data-label="Win %">61.1</td></tr><tr><td data-label="Player">Peter Laird</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">8</td><td class="num" data-label="Wins">4</td><td class="num" data-label="Losses">4</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Steve Turner</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">8</td><td class="num" data-label="Wins">4</td><td class="num" data-label="Losses">4</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Owen Fitzgerald</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Losses">3</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Michael Murphy</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">2</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Marty Mccurry</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">1</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Rob Connolly</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">1</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Rory Patton</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">1</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">John Campbell</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">8</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Losses">5</td><td class="num" data-label="Win %">37.5</td></tr><tr><td data-label="Player">Seán Mcnulty</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">8</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Losses">5</td><td class="num" data-label="Win %">37.5</td></tr><tr><td data-label="Player">Paul Mayse</td><td data-label="Club">Strabane</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">2</td><td class="num" data-label="Losses">4</td><td class="num" data-label="Win %">33.3</td></tr><tr><td data-label="Player">Andrea Wilson</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">3</td><td class="num" data-label="Win %">25.0</td></tr><tr><td data-label="Player">Graham Donaghy</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">3</td><td class="num" data-label="Win %">25.0</td></tr><tr><td data-label="Player">Paddy Boyle</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">3</td><td class="num" data-label="Win %">25.0</td></tr><tr><td data-label="Player">Chris Armstrong</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">5</td><td class="num" data-label="Win %">16.7</td></tr><tr><td data-label="Player">Chris Baulf</td><td data-label="Club">Strabane</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">5</td><td class="num" data-label="Win %">16.7</td></tr><tr><td data-label="Player">Ben Battley</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">8</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">7</td><td class="num" data-label="Win %">12.5</td></tr><tr><td data-label="Player">James Doran</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">4</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Michael Gallagher</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">4</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Thomas Williams</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">4</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Cillian Deehan</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Dewi Bolger Moore</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Jack Westman</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Martin Mccurry</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Patrick Mayse</td><td data-label="Club">Strabane</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Paul Blee</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">0.0</td></tr></tbody></table></div></section>
+<section class="block"><h2>Women – B Teams</h2><div class="card"><table class="stack"><thead><tr><th>Player</th><th>Club</th><th class="num">Matches</th><th class="num">Wins</th><th class="num">Losses</th><th class="num">Win %</th></tr></thead><tbody><tr><td data-label="Player">Cate Grimes</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">2</td><td class="num" data-label="Losses">0</td><td class="num" data-label="Win %">100.0</td></tr><tr><td data-label="Player">Catherine Gallen-Willcocks</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">7</td><td class="num" data-label="Wins">6</td><td class="num" data-label="Losses">1</td><td class="num" data-label="Win %">85.7</td></tr><tr><td data-label="Player">Kathy Bannigan</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">12</td><td class="num" data-label="Wins">10</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">83.3</td></tr><tr><td data-label="Player">Rachel Bradley</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">16</td><td class="num" data-label="Wins">12</td><td class="num" data-label="Losses">4</td><td class="num" data-label="Win %">75.0</td></tr><tr><td data-label="Player">Alix Rankin</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Losses">1</td><td class="num" data-label="Win %">75.0</td></tr><tr><td data-label="Player">Karen Mccracken</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Losses">1</td><td class="num" data-label="Win %">75.0</td></tr><tr><td data-label="Player">Paula Gallucci</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Losses">1</td><td class="num" data-label="Win %">75.0</td></tr><tr><td data-label="Player">Mary Cuthbertson</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">7</td><td class="num" data-label="Wins">5</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">71.4</td></tr><tr><td data-label="Player">Maeve Mclaughlin</td><td data-label="Club">Strabane</td><td class="num" data-label="Matches">12</td><td class="num" data-label="Wins">8</td><td class="num" data-label="Losses">4</td><td class="num" data-label="Win %">66.7</td></tr><tr><td data-label="Player">Zlata Tsurkan</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">8</td><td class="num" data-label="Wins">5</td><td class="num" data-label="Losses">3</td><td class="num" data-label="Win %">62.5</td></tr><tr><td data-label="Player">Laura Bradley</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">9</td><td class="num" data-label="Wins">5</td><td class="num" data-label="Losses">4</td><td class="num" data-label="Win %">55.6</td></tr><tr><td data-label="Player">Katrina Deas</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">10</td><td class="num" data-label="Wins">5</td><td class="num" data-label="Losses">5</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Maura Tighe</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">8</td><td class="num" data-label="Wins">4</td><td class="num" data-label="Losses">4</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Kristen Fenton</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Losses">3</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Pamela Preston</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Losses">3</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Geraldine O&#x27;Neill</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">2</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Jill Laird</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">2</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Siobhan Glackin</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">2</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Antoinette Steen</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">1</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Clodagh Kerr</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">1</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Joanne Mcgarrigle</td><td data-label="Club">Strabane</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">1</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Kerry Gallagher</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">1</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Nuala Magee</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">1</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Gill Davis</td><td data-label="Club">Strabane</td><td class="num" data-label="Matches">12</td><td class="num" data-label="Wins">4</td><td class="num" data-label="Losses">8</td><td class="num" data-label="Win %">33.3</td></tr><tr><td data-label="Player">Laura Rooney</td><td data-label="Club">Strabane</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">2</td><td class="num" data-label="Losses">4</td><td class="num" data-label="Win %">33.3</td></tr><tr><td data-label="Player">Irene Christie</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">10</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Losses">7</td><td class="num" data-label="Win %">30.0</td></tr><tr><td data-label="Player">Ineta Kryzeviciute</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">8</td><td class="num" data-label="Wins">2</td><td class="num" data-label="Losses">6</td><td class="num" data-label="Win %">25.0</td></tr><tr><td data-label="Player">Alison Miller</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">3</td><td class="num" data-label="Win %">25.0</td></tr><tr><td data-label="Player">Annette Greenstreet</td><td data-label="Club">Strabane</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">3</td><td class="num" data-label="Win %">25.0</td></tr><tr><td data-label="Player">Elisabeth Malcan</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">3</td><td class="num" data-label="Win %">25.0</td></tr><tr><td data-label="Player">Karen Atchison</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">3</td><td class="num" data-label="Win %">25.0</td></tr><tr><td data-label="Player">Svitlana Pashchenko</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">5</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">4</td><td class="num" data-label="Win %">20.0</td></tr><tr><td data-label="Player">Julie Griffiths</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">5</td><td class="num" data-label="Win %">16.7</td></tr><tr><td data-label="Player">Diane Gallagher</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Grainne Campbell</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Jane Thompson</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Stacy Mcateer</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Teresa Sweidan</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">0.0</td></tr></tbody></table></div></section>
+<section class="block"><h2>Women – C Teams</h2><div class="card"><table class="stack"><thead><tr><th>Player</th><th>Club</th><th class="num">Matches</th><th class="num">Wins</th><th class="num">Losses</th><th class="num">Win %</th></tr></thead><tbody><tr><td data-label="Player">Alice Lewis</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">8</td><td class="num" data-label="Wins">8</td><td class="num" data-label="Losses">0</td><td class="num" data-label="Win %">100.0</td></tr><tr><td data-label="Player">Eleanor Mcfeeleis</td><td data-label="Club">Strabane</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">6</td><td class="num" data-label="Losses">0</td><td class="num" data-label="Win %">100.0</td></tr><tr><td data-label="Player">Nuala Magee</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">6</td><td class="num" data-label="Losses">0</td><td class="num" data-label="Win %">100.0</td></tr><tr><td data-label="Player">Olivia Mccloskey</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">6</td><td class="num" data-label="Losses">0</td><td class="num" data-label="Win %">100.0</td></tr><tr><td data-label="Player">Colette Bradley</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">12</td><td class="num" data-label="Wins">9</td><td class="num" data-label="Losses">3</td><td class="num" data-label="Win %">75.0</td></tr><tr><td data-label="Player">Eva Hanser</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Losses">1</td><td class="num" data-label="Win %">75.0</td></tr><tr><td data-label="Player">Rachel Gallagher</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Losses">1</td><td class="num" data-label="Win %">75.0</td></tr><tr><td data-label="Player">Carmel Devlin</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">4</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">66.7</td></tr><tr><td data-label="Player">Rebekah Figini</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">4</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">66.7</td></tr><tr><td data-label="Player">Jeni Amariei</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">3</td><td class="num" data-label="Wins">2</td><td class="num" data-label="Losses">1</td><td class="num" data-label="Win %">66.7</td></tr><tr><td data-label="Player">Sarah Mckenna</td><td data-label="Club">Strabane</td><td class="num" data-label="Matches">15</td><td class="num" data-label="Wins">8</td><td class="num" data-label="Losses">7</td><td class="num" data-label="Win %">53.3</td></tr><tr><td data-label="Player">Ntombizanele Gcado</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">14</td><td class="num" data-label="Wins">7</td><td class="num" data-label="Losses">7</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Diane Gallagher</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">12</td><td class="num" data-label="Wins">6</td><td class="num" data-label="Losses">6</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Ursula Mcgee</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">8</td><td class="num" data-label="Wins">4</td><td class="num" data-label="Losses">4</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Anne-Marie Faulkner</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Losses">3</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Maria Mckenna Clarke</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Losses">3</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Carla Turner</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">2</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Emma Thompson</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">2</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Lynsey Kennedy</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">2</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Amanda Brown</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">1</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Sarah Keane</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">1</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Player">Joanne Mcgarrigle</td><td data-label="Club">Strabane</td><td class="num" data-label="Matches">5</td><td class="num" data-label="Wins">2</td><td class="num" data-label="Losses">3</td><td class="num" data-label="Win %">40.0</td></tr><tr><td data-label="Player">Mary Lambe</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">5</td><td class="num" data-label="Wins">2</td><td class="num" data-label="Losses">3</td><td class="num" data-label="Win %">40.0</td></tr><tr><td data-label="Player">Beata Komakowska</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">8</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Losses">5</td><td class="num" data-label="Win %">37.5</td></tr><tr><td data-label="Player">Karen Turner</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">8</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Losses">5</td><td class="num" data-label="Win %">37.5</td></tr><tr><td data-label="Player">Laura Allen</td><td data-label="Club">Strabane</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">5</td><td class="num" data-label="Win %">16.7</td></tr><tr><td data-label="Player">Stacy Mcateer</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Losses">5</td><td class="num" data-label="Win %">16.7</td></tr><tr><td data-label="Player">Jan Lewis</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">4</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Orla Callaghan</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">4</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Patricia Hackett</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">4</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Adele Mccloskey</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Ann Kelly</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Anthea Mcnulty</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Aoife Magee</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Hazel Keys</td><td data-label="Club">Strabane</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Ian Lewis</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">0.0</td></tr><tr><td data-label="Player">Triona Sweeney</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">2</td><td class="num" data-label="Wins">0</td><td class="num" data-label="Losses">2</td><td class="num" data-label="Win %">0.0</td></tr></tbody></table></div></section>
+<section class="block"><h2>Best Pairs – B Teams</h2><div class="card"><table class="stack"><thead><tr><th>Pair</th><th>Club</th><th class="num">Matches</th><th class="num">Wins</th><th class="num">Win %</th></tr></thead><tbody><tr><td data-label="Pair">Barry Porter &amp; Maeve Mclaughlin</td><td data-label="Club">Strabane</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">4</td><td class="num" data-label="Win %">100.0</td></tr><tr><td data-label="Pair">Bobby Sweeney &amp; Rachel Bradley</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">4</td><td class="num" data-label="Win %">100.0</td></tr><tr><td data-label="Pair">Cian Hackett &amp; Maura Tighe</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">4</td><td class="num" data-label="Win %">100.0</td></tr><tr><td data-label="Pair">Kathy Bannigan &amp; Phil Dilleyston</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">8</td><td class="num" data-label="Wins">6</td><td class="num" data-label="Win %">75.0</td></tr><tr><td data-label="Pair">Cian Blake &amp; Paula Gallucci</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Win %">75.0</td></tr><tr><td data-label="Pair">David Craig &amp; Karen Mccracken</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Win %">75.0</td></tr><tr><td data-label="Pair">David Grainger &amp; Katrina Deas</td><td data-label="Club">Omagh</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Win %">75.0</td></tr><tr><td data-label="Pair">Indrajith Prasanna &amp; Laura Bradley</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Win %">75.0</td></tr><tr><td data-label="Pair">Mark Wylam &amp; Rachel Bradley</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">8</td><td class="num" data-label="Wins">5</td><td class="num" data-label="Win %">62.5</td></tr><tr><td data-label="Pair">Amit Neogi &amp; Laura Bradley</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">1</td><td class="num" data-label="Win %">25.0</td></tr></tbody></table></div></section>
+<section class="block"><h2>Best Pairs – C Teams</h2><div class="card"><table class="stack"><thead><tr><th>Pair</th><th>Club</th><th class="num">Matches</th><th class="num">Wins</th><th class="num">Win %</th></tr></thead><tbody><tr><td data-label="Pair">Alice Lewis &amp; John O&#x27;Dwyer</td><td data-label="Club">Limavady</td><td class="num" data-label="Matches">8</td><td class="num" data-label="Wins">8</td><td class="num" data-label="Win %">100.0</td></tr><tr><td data-label="Pair">Eleanor Mcfeeleis &amp; Nigel Patterson</td><td data-label="Club">Strabane</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">6</td><td class="num" data-label="Win %">100.0</td></tr><tr><td data-label="Pair">Giles Hay &amp; Nuala Magee</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">6</td><td class="num" data-label="Win %">100.0</td></tr><tr><td data-label="Pair">Giles Hay &amp; Olivia Mccloskey</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">6</td><td class="num" data-label="Win %">100.0</td></tr><tr><td data-label="Pair">Colette Bradley &amp; Greg Mcnutt</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">5</td><td class="num" data-label="Win %">83.3</td></tr><tr><td data-label="Pair">Colette Bradley &amp; Mark Shevlin</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Win %">75.0</td></tr><tr><td data-label="Pair">Eva Hanser &amp; Greg Mcnutt</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Win %">75.0</td></tr><tr><td data-label="Pair">Greg Mcnutt &amp; Rebekah Figini</td><td data-label="Club">City of Derry</td><td class="num" data-label="Matches">4</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Win %">75.0</td></tr><tr><td data-label="Pair">Diane Gallagher &amp; Seán Mcnulty</td><td data-label="Club">Butt Hall</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Win %">50.0</td></tr><tr><td data-label="Pair">Gavin Gallagher &amp; Maria Mckenna Clarke</td><td data-label="Club">Letterkenny</td><td class="num" data-label="Matches">6</td><td class="num" data-label="Wins">3</td><td class="num" data-label="Win %">50.0</td></tr></tbody></table></div></section>
+<section class="block"><h2>Home vs Away – B Teams</h2><div class="card"><table class="stack"><thead><tr><th>Club</th><th class="num">Home matches</th><th class="num">Home wins</th><th class="num">Home win %</th><th class="num">Away matches</th><th class="num">Away wins</th><th class="num">Away win %</th><th>Verdict</th></tr></thead><tbody><tr><td data-label="Club">Butt Hall</td><td class="num" data-label="Home matches">20</td><td class="num" data-label="Home wins">11</td><td class="num" data-label="Home win %">55.0</td><td class="num" data-label="Away matches">12</td><td class="num" data-label="Away wins">6</td><td class="num" data-label="Away win %">50.0</td><td data-label="Verdict">Home better</td></tr><tr><td data-label="Club">City of Derry</td><td class="num" data-label="Home matches">12</td><td class="num" data-label="Home wins">7</td><td class="num" data-label="Home win %">58.3</td><td class="num" data-label="Away matches">24</td><td class="num" data-label="Away wins">6</td><td class="num" data-label="Away win %">25.0</td><td data-label="Verdict">Home better</td></tr><tr><td data-label="Club">Letterkenny</td><td class="num" data-label="Home matches">24</td><td class="num" data-label="Home wins">18</td><td class="num" data-label="Home win %">75.0</td><td class="num" data-label="Away matches">16</td><td class="num" data-label="Away wins">7</td><td class="num" data-label="Away win %">43.8</td><td data-label="Verdict">Home better</td></tr><tr><td data-label="Club">Limavady</td><td class="num" data-label="Home matches">12</td><td class="num" data-label="Home wins">9</td><td class="num" data-label="Home win %">75.0</td><td class="num" data-label="Away matches">20</td><td class="num" data-label="Away wins">8</td><td class="num" data-label="Away win %">40.0</td><td data-label="Verdict">Home better</td></tr><tr><td data-label="Club">Omagh</td><td class="num" data-label="Home matches">20</td><td class="num" data-label="Home wins">12</td><td class="num" data-label="Home win %">60.0</td><td class="num" data-label="Away matches">20</td><td class="num" data-label="Away wins">8</td><td class="num" data-label="Away win %">40.0</td><td data-label="Verdict">Home better</td></tr><tr><td data-label="Club">Strabane</td><td class="num" data-label="Home matches">20</td><td class="num" data-label="Home wins">12</td><td class="num" data-label="Home win %">60.0</td><td class="num" data-label="Away matches">16</td><td class="num" data-label="Away wins">4</td><td class="num" data-label="Away win %">25.0</td><td data-label="Verdict">Home better</td></tr></tbody></table></div></section>
+<section class="block"><h2>Home vs Away – C Teams</h2><div class="card"><table class="stack"><thead><tr><th>Club</th><th class="num">Home matches</th><th class="num">Home wins</th><th class="num">Home win %</th><th class="num">Away matches</th><th class="num">Away wins</th><th class="num">Away win %</th><th>Verdict</th></tr></thead><tbody><tr><td data-label="Club">Butt Hall</td><td class="num" data-label="Home matches">20</td><td class="num" data-label="Home wins">10</td><td class="num" data-label="Home win %">50.0</td><td class="num" data-label="Away matches">16</td><td class="num" data-label="Away wins">4</td><td class="num" data-label="Away win %">25.0</td><td data-label="Verdict">Home better</td></tr><tr><td data-label="Club">City of Derry</td><td class="num" data-label="Home matches">16</td><td class="num" data-label="Home wins">15</td><td class="num" data-label="Home win %">93.8</td><td class="num" data-label="Away matches">20</td><td class="num" data-label="Away wins">13</td><td class="num" data-label="Away win %">65.0</td><td data-label="Verdict">Home better</td></tr><tr><td data-label="Club">Letterkenny</td><td class="num" data-label="Home matches">16</td><td class="num" data-label="Home wins">5</td><td class="num" data-label="Home win %">31.2</td><td class="num" data-label="Away matches">12</td><td class="num" data-label="Away wins">2</td><td class="num" data-label="Away win %">16.7</td><td data-label="Verdict">Home better</td></tr><tr><td data-label="Club">Limavady</td><td class="num" data-label="Home matches">16</td><td class="num" data-label="Home wins">9</td><td class="num" data-label="Home win %">56.2</td><td class="num" data-label="Away matches">16</td><td class="num" data-label="Away wins">9</td><td class="num" data-label="Away win %">56.2</td><td data-label="Verdict">Same</td></tr><tr><td data-label="Club">Omagh</td><td class="num" data-label="Home matches">20</td><td class="num" data-label="Home wins">11</td><td class="num" data-label="Home win %">55.0</td><td class="num" data-label="Away matches">20</td><td class="num" data-label="Away wins">8</td><td class="num" data-label="Away win %">40.0</td><td data-label="Verdict">Home better</td></tr><tr><td data-label="Club">Strabane</td><td class="num" data-label="Home matches">16</td><td class="num" data-label="Home wins">9</td><td class="num" data-label="Home win %">56.2</td><td class="num" data-label="Away matches">20</td><td class="num" data-label="Away wins">9</td><td class="num" data-label="Away win %">45.0</td><td data-label="Verdict">Home better</td></tr></tbody></table></div></section>
 
-  <header>
-    <h1>Northwest Autumn Mixed Doubles 2026 – Performance Details</h1>
-    <p class="legend">
-      <strong>Club abbreviations:</strong>
-      STR = Strabane · LIM = Limavady · LTK = Letterkenny · DER = City of Derry · OMG = Omagh · BTH = Butt Hall
-    </p>
-    <p class="legend">Win % = matches won ÷ matches played × 100. Tables are sorted by win %, then by matches played.</p>
-    <p class="back"><a href="index.html">← Back to team results</a></p>
-  </header>
+</div>
+<section class="block highlights"><h2>Highlights</h2>
+<ul>
+<li>Unbeaten over 6 or more matches (C teams): Alice Lewis (Limavady) 8 from 8; Olivia Mccloskey (City of Derry) 6 from 6; Nuala Magee (City of Derry) 6 from 6; Eleanor Mcfeeleis (Strabane) 6 from 6.</li>
+<li>Best win % among players with 12 or more matches: Giles Hay (City of Derry, C) 12 from 12, a 100.0% record.</li>
+<li>Pairs with a 100% record over 4 or more matches: Giles Hay &amp; Nuala Magee (City of Derry, C) 6 from 6, and Eleanor Mcfeeleis &amp; Nigel Patterson (Strabane, C) 6 from 6.</li>
+<li>Most matches for one pair: Alice Lewis &amp; John O'Dwyer (Limavady, C) and Kathy Bannigan &amp; Phil Dilleyston (Butt Hall, B) each played 8; Kathy and Phil won 6 of 8 (75.0%).</li>
+<li>Highest home win %: City of Derry (C) won 15 of 16 home matches (93.8%). In B, Letterkenny (18 of 24) and Limavady (9 of 12) are level at 75.0%.</li>
+<li>Lowest away win %: Letterkenny (C) won 2 of 12 away matches (16.7%). In B, Strabane (4 of 16) and City of Derry (6 of 24) are level at 25.0%.</li>
+<li>No club has won none of its away matches, and no club has an "Away better" verdict. Limavady (C) is "Same" with 9 of 16 at home and 9 of 16 away.</li>
+<li>Big gap between divisions: Charles Duddy (Strabane) won 3 of 10 in B (30.0%) but 4 of 4 in C (100.0%).</li>
+</ul>
 
-  <div class="grid">
-
-    <div>
-      <h2>Men – B Teams</h2>
-      <p class="caption">Individual doubles matches, B teams only.</p>
-      <div class="table-wrap">
-        <table>
-          <colgroup><col style="width:34%"><col style="width:12%"><col style="width:13%"><col style="width:13%"><col style="width:13%"><col style="width:15%"></colgroup>
-          <thead><tr><th>Player</th><th>Club</th><th class="num">Played</th><th class="num">Won</th><th class="num">Lost</th><th class="num">Win %</th></tr></thead>
-          <tbody>
-            <tr><td>Jim Mccann</td><td>OMG</td><td class="num">4</td><td class="num">4</td><td class="num">0</td><td class="pct">100.0%</td></tr>
-            <tr><td>Rob Connolly</td><td>BTH</td><td class="num">2</td><td class="num">2</td><td class="num">0</td><td class="pct">100.0%</td></tr>
-            <tr><td>Samuel Perren</td><td>LTK</td><td class="num">6</td><td class="num">5</td><td class="num">1</td><td class="pct">83.3%</td></tr>
-            <tr><td>Phil Dilleyston</td><td>BTH</td><td class="num">8</td><td class="num">6</td><td class="num">2</td><td class="pct">75.0%</td></tr>
-            <tr><td>Bobby Sweeney</td><td>LTK</td><td class="num">4</td><td class="num">3</td><td class="num">1</td><td class="pct">75.0%</td></tr>
-            <tr><td>David Grainger</td><td>OMG</td><td class="num">4</td><td class="num">3</td><td class="num">1</td><td class="pct">75.0%</td></tr>
-            <tr><td>David Craig</td><td>LIM</td><td class="num">10</td><td class="num">7</td><td class="num">3</td><td class="pct">70.0%</td></tr>
-            <tr><td>Cian Blake</td><td>LIM</td><td class="num">6</td><td class="num">4</td><td class="num">2</td><td class="pct">66.7%</td></tr>
-            <tr><td>Indrajith Prasanna</td><td>LTK</td><td class="num">6</td><td class="num">4</td><td class="num">2</td><td class="pct">66.7%</td></tr>
-            <tr><td>Mark Wylam</td><td>LTK</td><td class="num">6</td><td class="num">4</td><td class="num">2</td><td class="pct">66.7%</td></tr>
-            <tr><td>Barry Porter</td><td>STR</td><td class="num">8</td><td class="num">5</td><td class="num">3</td><td class="pct">62.5%</td></tr>
-            <tr><td>Cian Hackett</td><td>BTH</td><td class="num">10</td><td class="num">5</td><td class="num">5</td><td class="pct">50.0%</td></tr>
-            <tr><td>Gary Curry</td><td>OMG</td><td class="num">6</td><td class="num">3</td><td class="num">3</td><td class="pct">50.0%</td></tr>
-            <tr><td>Kieran Mccauley</td><td>STR</td><td class="num">6</td><td class="num">3</td><td class="num">3</td><td class="pct">50.0%</td></tr>
-            <tr><td>Liam Mccurry</td><td>DER</td><td class="num">6</td><td class="num">3</td><td class="num">3</td><td class="pct">50.0%</td></tr>
-            <tr><td>Amit Neogi</td><td>LTK</td><td class="num">4</td><td class="num">2</td><td class="num">2</td><td class="pct">50.0%</td></tr>
-            <tr><td>Maxim Dobrynin</td><td>DER</td><td class="num">4</td><td class="num">2</td><td class="num">2</td><td class="pct">50.0%</td></tr>
-            <tr><td>Donal Chambers</td><td>DER</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="pct">50.0%</td></tr>
-            <tr><td>Conor Fitzerald</td><td>OMG</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="pct">50.0%</td></tr>
-            <tr><td>Jordan Wallace</td><td>LIM</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="pct">50.0%</td></tr>
-            <tr><td>Shaun Hamilton</td><td>STR</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="pct">50.0%</td></tr>
-            <tr><td>Charles Duddy</td><td>STR</td><td class="num">8</td><td class="num">3</td><td class="num">5</td><td class="pct">37.5%</td></tr>
-            <tr><td>Aidan Mccurry</td><td>DER</td><td class="num">8</td><td class="num">3</td><td class="num">5</td><td class="pct">37.5%</td></tr>
-            <tr><td>Conor Loughrey</td><td>OMG</td><td class="num">8</td><td class="num">2</td><td class="num">6</td><td class="pct">25.0%</td></tr>
-            <tr><td>Conor Mccloskey</td><td>OMG</td><td class="num">4</td><td class="num">1</td><td class="num">3</td><td class="pct">25.0%</td></tr>
-            <tr><td>David Lewis</td><td>LIM</td><td class="num">6</td><td class="num">1</td><td class="num">5</td><td class="pct">16.7%</td></tr>
-            <tr><td>Keith Bloomfield</td><td>DER</td><td class="num">6</td><td class="num">1</td><td class="num">5</td><td class="pct">16.7%</td></tr>
-            <tr><td>Rodger O'Connor</td><td>BTH</td><td class="num">4</td><td class="num">0</td><td class="num">4</td><td class="pct">0.0%</td></tr>
-            <tr><td>Jack Westman</td><td>BTH</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="pct">0.0%</td></tr>
-            <tr><td>Shane Coyle</td><td>BTH</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="pct">0.0%</td></tr>
-            <tr><td>Vincent O'Toole</td><td>LTK</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="pct">0.0%</td></tr>
-            <tr><td>Nyasha Chipamba</td><td>DER</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="pct">0.0%</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-
-    <div>
-      <h2>Men – C Teams</h2>
-      <p class="caption">Individual doubles matches, C teams only.</p>
-      <div class="table-wrap">
-        <table>
-          <colgroup><col style="width:34%"><col style="width:12%"><col style="width:13%"><col style="width:13%"><col style="width:13%"><col style="width:15%"></colgroup>
-          <thead><tr><th>Player</th><th>Club</th><th class="num">Played</th><th class="num">Won</th><th class="num">Lost</th><th class="num">Win %</th></tr></thead>
-          <tbody>
-            <tr><td>Giles Hay</td><td>DER</td><td class="num">10</td><td class="num">10</td><td class="num">0</td><td class="pct">100.0%</td></tr>
-            <tr><td>Adam Mcglue</td><td>OMG</td><td class="num">6</td><td class="num">6</td><td class="num">0</td><td class="pct">100.0%</td></tr>
-            <tr><td>Charles Duddy</td><td>STR</td><td class="num">4</td><td class="num">4</td><td class="num">0</td><td class="pct">100.0%</td></tr>
-            <tr><td>Greg Mcnutt</td><td>DER</td><td class="num">10</td><td class="num">8</td><td class="num">2</td><td class="pct">80.0%</td></tr>
-            <tr><td>John O'Dwyer</td><td>LIM</td><td class="num">8</td><td class="num">6</td><td class="num">2</td><td class="pct">75.0%</td></tr>
-            <tr><td>Gavin Gallagher</td><td>LTK</td><td class="num">4</td><td class="num">3</td><td class="num">1</td><td class="pct">75.0%</td></tr>
-            <tr><td>Mark Shevlin</td><td>DER</td><td class="num">4</td><td class="num">3</td><td class="num">1</td><td class="pct">75.0%</td></tr>
-            <tr><td>Martin Timony</td><td>BTH</td><td class="num">4</td><td class="num">3</td><td class="num">1</td><td class="pct">75.0%</td></tr>
-            <tr><td>Anthony Boland</td><td>BTH</td><td class="num">4</td><td class="num">3</td><td class="num">1</td><td class="pct">75.0%</td></tr>
-            <tr><td>Nigel Patterson</td><td>STR</td><td class="num">12</td><td class="num">6</td><td class="num">6</td><td class="pct">50.0%</td></tr>
-            <tr><td>Owen Fitzgerald</td><td>OMG</td><td class="num">6</td><td class="num">3</td><td class="num">3</td><td class="pct">50.0%</td></tr>
-            <tr><td>Peter Laird</td><td>LIM</td><td class="num">4</td><td class="num">2</td><td class="num">2</td><td class="pct">50.0%</td></tr>
-            <tr><td>Steve Turner</td><td>OMG</td><td class="num">4</td><td class="num">2</td><td class="num">2</td><td class="pct">50.0%</td></tr>
-            <tr><td>Rob Connolly</td><td>BTH</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="pct">50.0%</td></tr>
-            <tr><td>Andrea Wilson</td><td>OMG</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="pct">50.0%</td></tr>
-            <tr><td>Graham Donaghy</td><td>LTK</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="pct">50.0%</td></tr>
-            <tr><td>Michael Murphy</td><td>BTH</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="pct">50.0%</td></tr>
-            <tr><td>Rory Patton</td><td>BTH</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="pct">50.0%</td></tr>
-            <tr><td>Seán Mcnulty</td><td>BTH</td><td class="num">8</td><td class="num">3</td><td class="num">5</td><td class="pct">37.5%</td></tr>
-            <tr><td>Martin Mccurry</td><td>DER</td><td class="num">4</td><td class="num">1</td><td class="num">3</td><td class="pct">25.0%</td></tr>
-            <tr><td>Cliff Worley</td><td>OMG</td><td class="num">4</td><td class="num">1</td><td class="num">3</td><td class="pct">25.0%</td></tr>
-            <tr><td>Chris Baulf</td><td>STR</td><td class="num">6</td><td class="num">1</td><td class="num">5</td><td class="pct">16.7%</td></tr>
-            <tr><td>Ben Battley</td><td>LTK</td><td class="num">6</td><td class="num">1</td><td class="num">5</td><td class="pct">16.7%</td></tr>
-            <tr><td>John Campbell</td><td>LIM</td><td class="num">6</td><td class="num">1</td><td class="num">5</td><td class="pct">16.7%</td></tr>
-            <tr><td>Thomas Williams</td><td>LTK</td><td class="num">4</td><td class="num">0</td><td class="num">4</td><td class="pct">0.0%</td></tr>
-            <tr><td>James Doran</td><td>LTK</td><td class="num">4</td><td class="num">0</td><td class="num">4</td><td class="pct">0.0%</td></tr>
-            <tr><td>Paddy Boyle</td><td>LIM</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="pct">0.0%</td></tr>
-            <tr><td>Chris Armstrong</td><td>OMG</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="pct">0.0%</td></tr>
-            <tr><td>Paul Mayse</td><td>STR</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="pct">0.0%</td></tr>
-            <tr><td>Dewi Bolger Moore</td><td>BTH</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="pct">0.0%</td></tr>
-            <tr><td>Michael Gallagher</td><td>BTH</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="pct">0.0%</td></tr>
-            <tr><td>Paul Blee</td><td>BTH</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="pct">0.0%</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-
-    <div>
-      <h2>Women – B Teams</h2>
-      <p class="caption">Individual doubles matches, B teams only.</p>
-      <div class="table-wrap">
-        <table>
-          <colgroup><col style="width:34%"><col style="width:12%"><col style="width:13%"><col style="width:13%"><col style="width:13%"><col style="width:15%"></colgroup>
-          <thead><tr><th>Player</th><th>Club</th><th class="num">Played</th><th class="num">Won</th><th class="num">Lost</th><th class="num">Win %</th></tr></thead>
-          <tbody>
-            <tr><td>Kathy Bannigan</td><td>BTH</td><td class="num">12</td><td class="num">10</td><td class="num">2</td><td class="pct">83.3%</td></tr>
-            <tr><td>Rachel Bradley</td><td>LTK</td><td class="num">10</td><td class="num">8</td><td class="num">2</td><td class="pct">80.0%</td></tr>
-            <tr><td>Maeve Mclaughlin</td><td>STR</td><td class="num">10</td><td class="num">8</td><td class="num">2</td><td class="pct">80.0%</td></tr>
-            <tr><td>Kristen Fenton</td><td>LIM</td><td class="num">4</td><td class="num">3</td><td class="num">1</td><td class="pct">75.0%</td></tr>
-            <tr><td>Paula Gallucci</td><td>LIM</td><td class="num">4</td><td class="num">3</td><td class="num">1</td><td class="pct">75.0%</td></tr>
-            <tr><td>Mary Cuthbertson</td><td>OMG</td><td class="num">6</td><td class="num">4</td><td class="num">2</td><td class="pct">66.7%</td></tr>
-            <tr><td>Laura Bradley</td><td>LTK</td><td class="num">6</td><td class="num">4</td><td class="num">2</td><td class="pct">66.7%</td></tr>
-            <tr><td>Zlata Tsurkan</td><td>LTK</td><td class="num">6</td><td class="num">3</td><td class="num">3</td><td class="pct">50.0%</td></tr>
-            <tr><td>Katrina Deas</td><td>OMG</td><td class="num">6</td><td class="num">3</td><td class="num">3</td><td class="pct">50.0%</td></tr>
-            <tr><td>Pamela Preston</td><td>OMG</td><td class="num">6</td><td class="num">3</td><td class="num">3</td><td class="pct">50.0%</td></tr>
-            <tr><td>Catherine Gallen-Willcocks</td><td>DER</td><td class="num">6</td><td class="num">3</td><td class="num">3</td><td class="pct">50.0%</td></tr>
-            <tr><td>Ineta Kryzeviciute</td><td>OMG</td><td class="num">4</td><td class="num">2</td><td class="num">2</td><td class="pct">50.0%</td></tr>
-            <tr><td>Geraldine O'Neill</td><td>LIM</td><td class="num">4</td><td class="num">2</td><td class="num">2</td><td class="pct">50.0%</td></tr>
-            <tr><td>Jill Laird</td><td>LIM</td><td class="num">4</td><td class="num">2</td><td class="num">2</td><td class="pct">50.0%</td></tr>
-            <tr><td>Siobhan Glackin</td><td>LTK</td><td class="num">4</td><td class="num">2</td><td class="num">2</td><td class="pct">50.0%</td></tr>
-            <tr><td>Nuala Magee</td><td>DER</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="pct">50.0%</td></tr>
-            <tr><td>Karen Mccracken</td><td>LIM</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="pct">50.0%</td></tr>
-            <tr><td>Antoinette Steen</td><td>LIM</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="pct">50.0%</td></tr>
-            <tr><td>Alix Rankin</td><td>LIM</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="pct">50.0%</td></tr>
-            <tr><td>Joanne Mcgarrigle</td><td>STR</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="pct">50.0%</td></tr>
-            <tr><td>Kerry Gallagher</td><td>LTK</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="pct">50.0%</td></tr>
-            <tr><td>Clodagh Kerr</td><td>OMG</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="pct">50.0%</td></tr>
-            <tr><td>Elisabeth Malcan</td><td>DER</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="pct">50.0%</td></tr>
-            <tr><td>Maura Tighe</td><td>BTH</td><td class="num">6</td><td class="num">2</td><td class="num">4</td><td class="pct">33.3%</td></tr>
-            <tr><td>Irene Christie</td><td>DER</td><td class="num">8</td><td class="num">3</td><td class="num">5</td><td class="pct">37.5%</td></tr>
-            <tr><td>Gill Davis</td><td>STR</td><td class="num">8</td><td class="num">3</td><td class="num">5</td><td class="pct">37.5%</td></tr>
-            <tr><td>Karen Atchison</td><td>OMG</td><td class="num">4</td><td class="num">1</td><td class="num">3</td><td class="pct">25.0%</td></tr>
-            <tr><td>Julie Griffiths</td><td>BTH</td><td class="num">6</td><td class="num">1</td><td class="num">5</td><td class="pct">16.7%</td></tr>
-            <tr><td>Svitlana Pashchenko</td><td>DER</td><td class="num">6</td><td class="num">1</td><td class="num">5</td><td class="pct">16.7%</td></tr>
-            <tr><td>Laura Rooney</td><td>STR</td><td class="num">4</td><td class="num">0</td><td class="num">4</td><td class="pct">0.0%</td></tr>
-            <tr><td>Jane Thompson</td><td>LIM</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="pct">0.0%</td></tr>
-            <tr><td>Grainne Campbell</td><td>BTH</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="pct">0.0%</td></tr>
-            <tr><td>Diane Gallagher</td><td>BTH</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="pct">0.0%</td></tr>
-            <tr><td>Teresa Sweidan</td><td>DER</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="pct">0.0%</td></tr>
-            <tr><td>Alison Miller</td><td>DER</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="pct">0.0%</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-
-    <div>
-      <h2>Women – C Teams</h2>
-      <p class="caption">Individual doubles matches, C teams only.</p>
-      <div class="table-wrap">
-        <table>
-          <colgroup><col style="width:34%"><col style="width:12%"><col style="width:13%"><col style="width:13%"><col style="width:13%"><col style="width:15%"></colgroup>
-          <thead><tr><th>Player</th><th>Club</th><th class="num">Played</th><th class="num">Won</th><th class="num">Lost</th><th class="num">Win %</th></tr></thead>
-          <tbody>
-            <tr><td>Alice Lewis</td><td>LIM</td><td class="num">6</td><td class="num">6</td><td class="num">0</td><td class="pct">100.0%</td></tr>
-            <tr><td>Olivia Mccloskey</td><td>DER</td><td class="num">4</td><td class="num">4</td><td class="num">0</td><td class="pct">100.0%</td></tr>
-            <tr><td>Nuala Magee</td><td>DER</td><td class="num">6</td><td class="num">6</td><td class="num">0</td><td class="pct">100.0%</td></tr>
-            <tr><td>Eleanor Mcfeeleis</td><td>STR</td><td class="num">2</td><td class="num">2</td><td class="num">0</td><td class="pct">100.0%</td></tr>
-            <tr><td>Colette Bradley</td><td>DER</td><td class="num">10</td><td class="num">8</td><td class="num">2</td><td class="pct">80.0%</td></tr>
-            <tr><td>Maria Mckenna Clarke</td><td>LTK</td><td class="num">4</td><td class="num">3</td><td class="num">1</td><td class="pct">75.0%</td></tr>
-            <tr><td>Jeni Amariei</td><td>OMG</td><td class="num">4</td><td class="num">3</td><td class="num">1</td><td class="pct">75.0%</td></tr>
-            <tr><td>Eva Hanser</td><td>DER</td><td class="num">4</td><td class="num">3</td><td class="num">1</td><td class="pct">75.0%</td></tr>
-            <tr><td>Rachel Gallagher</td><td>BTH</td><td class="num">4</td><td class="num">3</td><td class="num">1</td><td class="pct">75.0%</td></tr>
-            <tr><td>Sarah Mckenna</td><td>STR</td><td class="num">12</td><td class="num">6</td><td class="num">6</td><td class="pct">50.0%</td></tr>
-            <tr><td>Diane Gallagher</td><td>BTH</td><td class="num">8</td><td class="num">4</td><td class="num">4</td><td class="pct">50.0%</td></tr>
-            <tr><td>Joanne Mcgarrigle</td><td>STR</td><td class="num">4</td><td class="num">2</td><td class="num">2</td><td class="pct">50.0%</td></tr>
-            <tr><td>Emma Thompson</td><td>LIM</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="pct">50.0%</td></tr>
-            <tr><td>Carmel Devlin</td><td>LIM</td><td class="num">4</td><td class="num">2</td><td class="num">2</td><td class="pct">50.0%</td></tr>
-            <tr><td>Sarah Keane</td><td>LTK</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="pct">50.0%</td></tr>
-            <tr><td>Ntombizanele Gcado</td><td>OMG</td><td class="num">10</td><td class="num">5</td><td class="num">5</td><td class="pct">50.0%</td></tr>
-            <tr><td>Ursula Mcgee</td><td>OMG</td><td class="num">6</td><td class="num">3</td><td class="num">3</td><td class="pct">50.0%</td></tr>
-            <tr><td>Karen Turner</td><td>OMG</td><td class="num">4</td><td class="num">2</td><td class="num">2</td><td class="pct">50.0%</td></tr>
-            <tr><td>Rebekah Figini</td><td>DER</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="pct">50.0%</td></tr>
-            <tr><td>Mary Lambe</td><td>BTH</td><td class="num">4</td><td class="num">2</td><td class="num">2</td><td class="pct">50.0%</td></tr>
-            <tr><td>Anne-Marie Faulkner</td><td>BTH</td><td class="num">6</td><td class="num">3</td><td class="num">3</td><td class="pct">50.0%</td></tr>
-            <tr><td>Laura Allen</td><td>STR</td><td class="num">4</td><td class="num">1</td><td class="num">3</td><td class="pct">25.0%</td></tr>
-            <tr><td>Beata Komakowska</td><td>LTK</td><td class="num">6</td><td class="num">1</td><td class="num">5</td><td class="pct">16.7%</td></tr>
-            <tr><td>Stacy Mcateer</td><td>LIM</td><td class="num">4</td><td class="num">0</td><td class="num">4</td><td class="pct">0.0%</td></tr>
-            <tr><td>Jan Lewis</td><td>LTK</td><td class="num">4</td><td class="num">0</td><td class="num">4</td><td class="pct">0.0%</td></tr>
-            <tr><td>Orla Callaghan</td><td>LTK</td><td class="num">4</td><td class="num">0</td><td class="num">4</td><td class="pct">0.0%</td></tr>
-            <tr><td>Lynsey Kennedy</td><td>LIM</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="pct">0.0%</td></tr>
-            <tr><td>Adele Mccloskey</td><td>LIM</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="pct">0.0%</td></tr>
-            <tr><td>Hazel Keys</td><td>STR</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="pct">0.0%</td></tr>
-            <tr><td>Aoife Magee</td><td>DER</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="pct">0.0%</td></tr>
-            <tr><td>Anthea Mcnulty</td><td>BTH</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="pct">0.0%</td></tr>
-            <tr><td>Patricia Hackett</td><td>BTH</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="pct">0.0%</td></tr>
-            <tr><td>Ann Kelly</td><td>BTH</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="pct">0.0%</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-
-    <div>
-      <h2>Best Pairs – B Teams</h2>
-      <p class="caption">Pairs with at least 4 matches together, ranked by win %. Only 8 B pairs reached 4 matches, so the list has 8 rows.</p>
-      <div class="table-wrap">
-        <table>
-          <colgroup><col style="width:44%"><col style="width:12%"><col style="width:11%"><col style="width:11%"><col style="width:11%"><col style="width:11%"></colgroup>
-          <thead><tr><th>Pair</th><th>Club</th><th class="num">Played</th><th class="num">Won</th><th class="num">Lost</th><th class="num">Win %</th></tr></thead>
-          <tbody>
-            <tr><td>Maeve Mclaughlin &amp; Barry Porter</td><td>STR</td><td class="num">4</td><td class="num">4</td><td class="num">0</td><td class="pct">100.0%</td></tr>
-            <tr><td>Kathy Bannigan &amp; Phil Dilleyston</td><td>BTH</td><td class="num">8</td><td class="num">6</td><td class="num">2</td><td class="pct">75.0%</td></tr>
-            <tr><td>Rachel Bradley &amp; Mark Wylam</td><td>LTK</td><td class="num">4</td><td class="num">3</td><td class="num">1</td><td class="pct">75.0%</td></tr>
-            <tr><td>Paula Gallucci &amp; Cian Blake</td><td>LIM</td><td class="num">4</td><td class="num">3</td><td class="num">1</td><td class="pct">75.0%</td></tr>
-            <tr><td>Gill Davis &amp; Charles Duddy</td><td>STR</td><td class="num">4</td><td class="num">1</td><td class="num">3</td><td class="pct">25.0%</td></tr>
-            <tr><td>Irene Christie &amp; Liam Mccurry</td><td>DER</td><td class="num">4</td><td class="num">1</td><td class="num">3</td><td class="pct">25.0%</td></tr>
-            <tr><td>Julie Griffiths &amp; Cian Hackett</td><td>BTH</td><td class="num">4</td><td class="num">1</td><td class="num">3</td><td class="pct">25.0%</td></tr>
-            <tr><td>Karen Atchison &amp; Conor Loughrey</td><td>OMG</td><td class="num">4</td><td class="num">1</td><td class="num">3</td><td class="pct">25.0%</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-
-    <div>
-      <h2>Best Pairs – C Teams (Top 10)</h2>
-      <p class="caption">Pairs with at least 4 matches together, ranked by win %.</p>
-      <div class="table-wrap">
-        <table>
-          <colgroup><col style="width:44%"><col style="width:12%"><col style="width:11%"><col style="width:11%"><col style="width:11%"><col style="width:11%"></colgroup>
-          <thead><tr><th>Pair</th><th>Club</th><th class="num">Played</th><th class="num">Won</th><th class="num">Lost</th><th class="num">Win %</th></tr></thead>
-          <tbody>
-            <tr><td>Alice Lewis &amp; John O'Dwyer</td><td>LIM</td><td class="num">6</td><td class="num">6</td><td class="num">0</td><td class="pct">100.0%</td></tr>
-            <tr><td>Nuala Magee &amp; Giles Hay</td><td>DER</td><td class="num">6</td><td class="num">6</td><td class="num">0</td><td class="pct">100.0%</td></tr>
-            <tr><td>Colette Bradley &amp; Greg Mcnutt</td><td>DER</td><td class="num">4</td><td class="num">4</td><td class="num">0</td><td class="pct">100.0%</td></tr>
-            <tr><td>Olivia Mccloskey &amp; Giles Hay</td><td>DER</td><td class="num">4</td><td class="num">4</td><td class="num">0</td><td class="pct">100.0%</td></tr>
-            <tr><td>Sarah Mckenna &amp; Charles Duddy</td><td>STR</td><td class="num">4</td><td class="num">4</td><td class="num">0</td><td class="pct">100.0%</td></tr>
-            <tr><td>Colette Bradley &amp; Mark Shevlin</td><td>DER</td><td class="num">4</td><td class="num">3</td><td class="num">1</td><td class="pct">75.0%</td></tr>
-            <tr><td>Eva Hanser &amp; Greg Mcnutt</td><td>DER</td><td class="num">4</td><td class="num">3</td><td class="num">1</td><td class="pct">75.0%</td></tr>
-            <tr><td>Maria Mckenna Clarke &amp; Gavin Gallagher</td><td>LTK</td><td class="num">4</td><td class="num">3</td><td class="num">1</td><td class="pct">75.0%</td></tr>
-            <tr><td>Diane Gallagher &amp; Seán Mcnulty</td><td>BTH</td><td class="num">6</td><td class="num">3</td><td class="num">3</td><td class="pct">50.0%</td></tr>
-            <tr><td>Ntombizanele Gcado &amp; Owen Fitzgerald</td><td>OMG</td><td class="num">6</td><td class="num">3</td><td class="num">3</td><td class="pct">50.0%</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-
-  </div>
-
-  <h2>Home vs Away – Team Performance</h2>
-  <p class="caption">Doubles match win % at home and away for each team. Home means the first-named club in each tie label (e.g. STR v LIM). The verdict compares home and away win %.</p>
-
-  <h2>B Teams</h2>
-  <div class="table-wrap">
-    <table style="table-layout:auto">
-      <thead>
-        <tr><th rowspan="2">Team</th><th colspan="3">Home</th><th colspan="3">Away</th><th rowspan="2">Home vs Away</th></tr>
-        <tr><th class="num">Played</th><th class="num">Won</th><th class="num">Win %</th><th class="num">Played</th><th class="num">Won</th><th class="num">Win %</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>Butt Hall</td><td class="num">16</td><td class="num">7</td><td class="pct">43.8%</td><td class="num">12</td><td class="num">6</td><td class="pct">50.0%</td><td style="font-weight:700">Away better</td></tr>
-        <tr><td>City of Derry</td><td class="num">8</td><td class="num">4</td><td class="pct">50.0%</td><td class="num">20</td><td class="num">6</td><td class="pct">30.0%</td><td style="font-weight:700">Home better</td></tr>
-        <tr><td>Letterkenny</td><td class="num">20</td><td class="num">14</td><td class="pct">70.0%</td><td class="num">8</td><td class="num">4</td><td class="pct">50.0%</td><td style="font-weight:700">Home better</td></tr>
-        <tr><td>Limavady</td><td class="num">8</td><td class="num">5</td><td class="pct">62.5%</td><td class="num">16</td><td class="num">8</td><td class="pct">50.0%</td><td style="font-weight:700">Home better</td></tr>
-        <tr><td>Omagh</td><td class="num">16</td><td class="num">10</td><td class="pct">62.5%</td><td class="num">12</td><td class="num">4</td><td class="pct">33.3%</td><td style="font-weight:700">Home better</td></tr>
-        <tr><td>Strabane</td><td class="num">12</td><td class="num">8</td><td class="pct">66.7%</td><td class="num">12</td><td class="num">4</td><td class="pct">33.3%</td><td style="font-weight:700">Home better</td></tr>
-      </tbody>
-    </table>
-  </div>
-
-  <h2>C Teams</h2>
-  <div class="table-wrap">
-    <table style="table-layout:auto">
-      <thead>
-        <tr><th rowspan="2">Team</th><th colspan="3">Home</th><th colspan="3">Away</th><th rowspan="2">Home vs Away</th></tr>
-        <tr><th class="num">Played</th><th class="num">Won</th><th class="num">Win %</th><th class="num">Played</th><th class="num">Won</th><th class="num">Win %</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>Butt Hall</td><td class="num">12</td><td class="num">8</td><td class="pct">66.7%</td><td class="num">16</td><td class="num">4</td><td class="pct">25.0%</td><td style="font-weight:700">Home better</td></tr>
-        <tr><td>City of Derry</td><td class="num">12</td><td class="num">11</td><td class="pct">91.7%</td><td class="num">16</td><td class="num">11</td><td class="pct">68.8%</td><td style="font-weight:700">Home better</td></tr>
-        <tr><td>Letterkenny</td><td class="num">16</td><td class="num">5</td><td class="pct">31.3%</td><td class="num">4</td><td class="num">0</td><td class="pct">0.0%</td><td style="font-weight:700">Home better</td></tr>
-        <tr><td>Limavady</td><td class="num">8</td><td class="num">3</td><td class="pct">37.5%</td><td class="num">12</td><td class="num">6</td><td class="pct">50.0%</td><td style="font-weight:700">Away better</td></tr>
-        <tr><td>Omagh</td><td class="num">16</td><td class="num">9</td><td class="pct">56.3%</td><td class="num">8</td><td class="num">4</td><td class="pct">50.0%</td><td style="font-weight:700">Home better</td></tr>
-        <tr><td>Strabane</td><td class="num">8</td><td class="num">3</td><td class="pct">37.5%</td><td class="num">16</td><td class="num">8</td><td class="pct">50.0%</td><td style="font-weight:700">Away better</td></tr>
-      </tbody>
-    </table>
-  </div>
-
-  <h2>Highlights</h2>
-  <p class="caption">Notable results taken from the tables above.</p>
-  <div class="table-wrap" style="padding:10px 14px">
-    <ul style="margin:0;padding-left:18px;line-height:1.5">
-      <li style="margin-bottom:8px"><strong>Unbeaten in C:</strong> Giles Hay won all 10 of his C matches, the best record on the page for anyone with 10 or more matches. Alice Lewis (6 from 6) and Nuala Magee (6 from 6) are also unbeaten in C.</li>
-      <li style="margin-bottom:8px"><strong>Perfect pairs:</strong> Alice Lewis &amp; John O'Dwyer and Nuala Magee &amp; Giles Hay both won all 6 of their C matches together.</li>
-      <li style="margin-bottom:8px"><strong>Strongest home sides:</strong> City of Derry C won 91.7% of their home matches (11 from 12), the highest home figure on the page. Letterkenny B won 70.0% at home (14 from 20), the best home record in B.</li>
-      <li style="margin-bottom:8px"><strong>No away wins:</strong> Letterkenny C have won none of their 4 away matches.</li>
-      <li style="margin-bottom:8px"><strong>Travel well:</strong> Butt Hall B are the only B team that win more away than at home (50.0% away, 43.8% at home). In C, Strabane and Limavady also win more away than at home.</li>
-      <li style="margin-bottom:8px"><strong>Split personality:</strong> Charles Duddy is unbeaten in C (4 from 4) but has won only 3 of 8 in B (37.5%).</li>
-      <li style="margin-bottom:8px"><strong>Most matches, best rate:</strong> Kathy Bannigan played 12 B matches and won 10 (83.3%), the best win rate among players with 12 or more matches. Sarah Mckenna and Nigel Patterson also played 12 C matches each, but both won half.</li>
-      <li><strong>Best B pairing:</strong> Maeve Mclaughlin &amp; Barry Porter won all 4 of their B matches together. Kathy Bannigan &amp; Phil Dilleyston won 6 of 8, the most matches played by any B pair.</li>
-    </ul>
-  </div>
-
+</section>
 </div>
 </body>
 </html>
