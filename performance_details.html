@@ -34,20 +34,15 @@ tbody tr:last-child td{border-bottom:none}
 .highlights-box li:last-child{margin-bottom:0}
 .verdict{font-weight:700}
 @media (max-width:720px){
-  .container{padding:12px 8px}
-  .table-wrap{background:none;border:none;overflow:visible}
-  thead{display:none}
-  table,tbody,tr,td{display:block;width:100%}
-  table{table-layout:auto}
-  colgroup{display:none}
-  tbody tr{background:var(--surface);border:1px solid var(--border);border-radius:10px;margin-bottom:10px;overflow:hidden;padding:4px 0}
-  tbody tr:nth-child(even) td{background:transparent}
-  td{border:none;padding:4px 12px;font-size:0.88rem;text-align:left}
-  td.num,td.pct{text-align:left;white-space:normal}
-  td[data-label]::before{content:attr(data-label);display:inline-block;min-width:92px;font-size:0.72rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:600}
-  td[data-label="Player"],td[data-label="Pair"],td[data-label="Team"]{font-weight:700;font-size:0.95rem;padding-top:8px}
-  td[data-label="Player"]::before,td[data-label="Pair"]::before,td[data-label="Team"]::before{content:none}
-  .highlights-box{padding:10px 12px}
+  .container{padding:12px 6px}
+  .table-wrap{overflow:hidden}
+  table{table-layout:fixed}
+  th,td{padding:5px 3px;font-size:0.74rem;line-height:1.25}
+  thead th{white-space:normal}
+  .num,.pct{white-space:nowrap}
+  .highlights-box{padding:10px 10px}
+  .highlights-box ul{padding-left:14px}
+  .highlights-box li{font-size:0.86rem}
 }
 
 </style>
